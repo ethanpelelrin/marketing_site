@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marketing Agency</title>
+  <style>
+    body { margin:0; font-family:sans-serif; background:#E3F2FF; color:#000; }
+    a { text-decoration:none; }
+
+    /* HERO SECTION */
+    .hero { text-align:center; padding:100px 20px; }
+    .hero h1 { font-size:48px; margin-bottom:20px; }
+    .hero p { font-size:20px; opacity:0.7; margin-bottom:30px; }
+    .btn { background:#000; color:#fff; padding:15px 30px; font-size:18px; border:none; cursor:pointer; }
+
+    /* ABOUT SECTION */
+    .about { display:flex; flex-wrap:wrap; padding:80px 20px; gap:40px; background:#E3F2FF; }
+    .about-text { flex:1; min-width:300px; }
+    .about-text h2 { font-size:32px; margin-bottom:20px; }
+    .about-text p { font-size:18px; margin-bottom:10px; }
+    .about-img { flex:1; min-width:300px; height:300px; background:#0A1A2F; }
+
+    /* SERVICES SECTION */
+    .services { padding:80px 20px; background:#D0ECFF; }
+    .services h2 { font-size:28px; margin-bottom:20px; }
+    .services p { font-size:18px; margin-bottom:10px; }
+
+    /* WHY WORK WITH US */
+    .why { text-align:center; padding:80px 20px; background:#E3F2FF; }
+    .why h2 { font-size:32px; margin-bottom:20px; }
+    .why p { font-size:18px; margin-bottom:10px; }
+
+    /* HOW IT WORKS */
+    .how { display:flex; flex-wrap:wrap; justify-content:center; gap:40px; padding:80px 20px; background:#000; color:#fff; }
+    .step { flex:1; min-width:250px; text-align:center; }
+    .step h3 { font-size:24px; margin-bottom:10px; }
+    .step p { font-size:16px; }
+
+    /* CTA */
+    .cta { text-align:center; padding:80px 20px; background:#E3F2FF; }
+    .cta h2 { font-size:36px; margin-bottom:30px; }
+
+    /* Responsive */
+    @media(max-width:768px){
+      .about { flex-direction:column; align-items:center; }
+      .how { flex-direction:column; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h1>Make Your Business Dreams Come True With Powerful Marketing Strategies.</h1>
+    <p>We help epoxy companies stay fully booked for months, and clothing brands increase their ROAS in under 90 days.</p>
+    <button class="btn" onclick="document.getElementById('calendly').scrollIntoView({behavior:'smooth'})">
+      See Our Availability & Book a Call
+    </button>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="about">
+    <div class="about-text">
+      <h2>Who We Are</h2>
+      <p>We are a performance-driven marketing agency that helps local businesses and e-commerce brands grow through proven strategies, clear execution, and simple communication.</p>
+      <p>Our goal is to bring you more customers in a predictable and profitable way.</p>
+      <p><strong>We currently work with 10+ businesses and have generated over $200,000 in revenue for our clients.</strong></p>
+    </div>
+    <div class="about-img"></div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services">
+    <h2>Core Services (Epoxy & Clothing)</h2>
+    <p>• Weekly Strategy & Reporting</p>
+    <p>• High-Converting Ads</p>
+    <p>• Creative Production (video & photo editing)</p>
+    <p>• Full Social Ads Management (Facebook & Instagram)</p>
+    <p>• Problem Solving & Optimization</p>
+    <h2>Additional Service (Epoxy Only)</h2>
+    <p>• Lead Qualification</p>
+  </section>
+
+  <!-- WHY WORK WITH US -->
+  <section class="why">
+    <h2>Growth Made Simple.</h2>
+    <p>• Proven systems for epoxy and clothing brands</p>
+    <p>• Clear, structured strategies</p>
+    <p>• Fast and organized implementation</p>
+    <p>• No unnecessary complexity</p>
+    <p>• Transparent communication</p>
+    <p>• Built for long-term success</p>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how">
+    <div class="step">
+      <h3>1. Book a Call</h3>
+      <p>Pick a time that works for you.</p>
+    </div>
+    <div class="step">
+      <h3>2. Project Review</h3>
+      <p>We look at your goals and challenges.</p>
+    </div>
+    <div class="step">
+      <h3>3. Execution & Growth</h3>
+      <p>We build and manage a system that consistently brings clients or customers.</p>
+    </div>
+  </section>
+
+  <!-- CTA + Calendly -->
+  <section class="cta" id="calendly">
+    <h2>Ready to grow your business? Let’s talk.</h2>
+
+    <!-- Calendly Inline Widget -->
+    <div class="calendly-inline-widget" 
+         data-url="https://calendly.com/ethan-pellerin-business/marketing-consultation" 
+         style="min-width:320px;height:630px;">
+    </div>
+  </section>
+
+  <!-- Calendly Widget Script -->
+  <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
+
+</body>
+</html>
